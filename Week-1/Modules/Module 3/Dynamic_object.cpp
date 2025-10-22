@@ -1,0 +1,27 @@
+#include <bits/stdc++.h>
+using namespace std;
+class Student
+{
+    public: 
+    int roll;
+    int cls;
+    double gpa;
+
+    Student( int roll, int cls, double gpa)
+    {
+ //(*this).roll similar to this->roll
+    this->roll= roll;
+    this->cls=cls;
+    this->gpa=gpa;
+   
+    // perametarized constructor;
+    }
+};
+int main() {
+     
+Student rahim(45, 5, 3.99); // ( perameterized )conustructor call from here
+ Student *karim =new Student(46 ,5 ,3.91); //dynamic object
+cout<<rahim.roll<<" "<<rahim.cls<<" "<<rahim.gpa<<endl;
+cout<<(*karim).roll<<" "<<(*karim).cls<<" "<<(*karim).gpa<<endl;
+  return 0;
+}
